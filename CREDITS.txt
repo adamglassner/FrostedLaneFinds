@@ -1,0 +1,11 @@
+FROSTED LANE FINDS  (v@VERSION@)
+
+Story, scenes, puzzles, music and sound: Ironite.
+Finale tune: Silent Night, Franz Xaver Gruber, 1818 (public domain).
+
+3D scenes modelled in code and rendered with Blender Cycles (blender.org).
+Built with Go and Ebitengine (Apache License 2.0, ebitengine.org).
+Lettering: Cinzel and EB Garamond (SIL Open Font License 1.1), Homemade Apple
+(Apache License 2.0). See FONT-LICENSES.txt.
+
+Alder Falls and everyone in it are made up.

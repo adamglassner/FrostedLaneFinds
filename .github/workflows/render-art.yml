@@ -1,0 +1,44 @@
+# Re-renders the game's 3D artwork (Blender's Cycles engine, headless).
+# Runs only when you click "Run workflow", or when a branch named art/* is pushed.
+# Finished pictures are pushed to a branch named art-out/<place>.
+name: Render art
+on:
+  push:
+    branches: ["art/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  vista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libcairo2 fonts-dejavu
+      - run: pip install bpy==5.3.1 pillow cairocffi numpy
+      - run: |
+          cd tools/art && export FLF_TEX=/tmp/flf_tex && mkdir -p /tmp/out && python textures.py && python vista.py 1920 | grep -v '^Fra' | tail -3
+          cp /tmp/vista.png /tmp/flf_tex/ && python textures.py && cp /tmp/vista.png /tmp/out/ && cp /tmp/flf_tex/rose.png /tmp/out/
+      - uses: actions/cache/save@v4
+        with: { path: /tmp/flf_tex, key: "tex-${{ github.sha }}" }
+      - run: cd /tmp/out && git init -q -b out && git add -A && git -c user.name=art -c user.email=art@users.noreply.github.com commit -qm vista && git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:art-out/vista
+  scene:
+    needs: vista
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        place: [parlor, workshop, lane, depot, store, attic, chapel, morning]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/cache/restore@v4
+        with: { path: /tmp/flf_tex, key: "tex-${{ github.sha }}", fail-on-cache-miss: true }
+      - run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libcairo2 fonts-dejavu
+      - run: pip install bpy==5.3.1 pillow cairocffi numpy
+      - run: cd tools/art && python scenes.py ${{ matrix.place }} 2560 64 /tmp/out | grep -v '^Fra\|Saved'
+      - run: cd /tmp/out && git init -q -b out && git add -A && git -c user.name=art -c user.email=art@users.noreply.github.com commit -qm "${{ matrix.place }}" && git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:art-out/${{ matrix.place }}
