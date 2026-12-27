@@ -1,0 +1,340 @@
+[
+ {
+  "id": 1,
+  "name": "watch",
+  "label": "Pocket watch",
+  "box": [
+   924,
+   468,
+   983,
+   541
+  ],
+  "px": 2378,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "magnifier",
+  "label": "Magnifying glass",
+  "box": [
+   367,
+   124,
+   408,
+   247
+  ],
+  "px": 2147,
+  "vis": 0.57
+ },
+ {
+  "id": 3,
+  "name": "chess_king",
+  "label": "Chess king",
+  "box": [
+   1556,
+   490,
+   1634,
+   528
+  ],
+  "px": 1355,
+  "vis": 1.0
+ },
+ {
+  "id": 4,
+  "name": "spectacles",
+  "label": "Reading glasses",
+  "box": [
+   1000,
+   1346,
+   1116,
+   1408
+  ],
+  "px": 2356,
+  "vis": 1.0
+ },
+ {
+  "id": 5,
+  "name": "teacup",
+  "label": "Teacup",
+  "box": [
+   636,
+   1103,
+   737,
+   1176
+  ],
+  "px": 5412,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "letter",
+  "label": "Sealed letter",
+  "box": [
+   1352,
+   460,
+   1450,
+   529
+  ],
+  "px": 6091,
+  "vis": 0.96
+ },
+ {
+  "id": 7,
+  "name": "thimble",
+  "label": "Silver thimble",
+  "box": [
+   590,
+   1096,
+   636,
+   1162
+  ],
+  "px": 2357,
+  "vis": 1.0
+ },
+ {
+  "id": 8,
+  "name": "thread",
+  "label": "Spool of thread",
+  "box": [
+   566,
+   208,
+   628,
+   251
+  ],
+  "px": 1954,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "locket",
+  "label": "Gold locket",
+  "box": [
+   1707,
+   206,
+   1738,
+   275
+  ],
+  "px": 816,
+  "vis": 0.72
+ },
+ {
+  "id": 10,
+  "name": "candy_cane",
+  "label": "Candy cane",
+  "box": [
+   530,
+   1051,
+   594,
+   1163
+  ],
+  "px": 2299,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "star_ornament",
+  "label": "Tin star",
+  "box": [
+   1678,
+   163,
+   1740,
+   208
+  ],
+  "px": 1369,
+  "vis": 0.78
+ },
+ {
+  "id": 12,
+  "name": "cardinal",
+  "label": "Cardinal figurine",
+  "box": [
+   198,
+   548,
+   274,
+   631
+  ],
+  "px": 2678,
+  "vis": 0.97
+ },
+ {
+  "id": 13,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   1448,
+   1249,
+   1482,
+   1338
+  ],
+  "px": 1119,
+  "vis": 1.0
+ },
+ {
+  "id": 14,
+  "name": "playing_card",
+  "label": "Queen of Hearts",
+  "box": [
+   648,
+   1012,
+   709,
+   1105
+  ],
+  "px": 4437,
+  "vis": 0.92
+ },
+ {
+  "id": 15,
+  "name": "pipe",
+  "label": "Briar pipe",
+  "box": [
+   319,
+   212,
+   405,
+   250
+  ],
+  "px": 1432,
+  "vis": 0.94
+ },
+ {
+  "id": 16,
+  "name": "walnut",
+  "label": "Walnut",
+  "box": [
+   1532,
+   1320,
+   1580,
+   1359
+  ],
+  "px": 1385,
+  "vis": 1.0
+ },
+ {
+  "id": 17,
+  "name": "music_box",
+  "label": "Music box",
+  "box": [
+   466,
+   369,
+   533,
+   444
+  ],
+  "px": 3870,
+  "vis": 0.72
+ },
+ {
+  "id": 18,
+  "name": "perfume",
+  "label": "Perfume bottle",
+  "box": [
+   826,
+   459,
+   863,
+   533
+  ],
+  "px": 997,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "feather",
+  "label": "White feather",
+  "box": [
+   296,
+   122,
+   330,
+   250
+  ],
+  "px": 2054,
+  "vis": 1.0
+ },
+ {
+  "id": 20,
+  "name": "die",
+  "label": "Ivory die",
+  "box": [
+   835,
+   503,
+   873,
+   541
+  ],
+  "px": 1386,
+  "vis": 1.0
+ },
+ {
+  "id": 21,
+  "name": "ornament",
+  "label": "Red glass bauble",
+  "box": [
+   1220,
+   680,
+   1273,
+   744
+  ],
+  "px": 2269,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "holly",
+  "label": "Holly sprig",
+  "box": [
+   1027,
+   671,
+   1094,
+   719
+  ],
+  "px": 1100,
+  "vis": 0.95
+ },
+ {
+  "id": 23,
+  "name": "ribbon_spool",
+  "label": "Wax seal stamp",
+  "box": [
+   537,
+   720,
+   556,
+   792
+  ],
+  "px": 895,
+  "vis": 0.79
+ },
+ {
+  "id": 24,
+  "name": "photograph",
+  "label": "Loose photograph",
+  "box": [
+   1407,
+   528,
+   1495,
+   542
+  ],
+  "px": 815,
+  "vis": 0.82
+ },
+ {
+  "id": 25,
+  "name": "handbell",
+  "label": "Brass handbell",
+  "box": [
+   1151,
+   1312,
+   1251,
+   1375
+  ],
+  "px": 2672,
+  "vis": 0.97
+ },
+ {
+  "id": 26,
+  "name": "scissors",
+  "label": "Scissors",
+  "box": [
+   888,
+   170,
+   935,
+   278
+  ],
+  "px": 1272,
+  "vis": 0.97
+ }
+]
