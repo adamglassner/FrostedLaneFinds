@@ -1,0 +1,366 @@
+[
+ {
+  "id": 1,
+  "name": "watch",
+  "label": "Pocket watch",
+  "box": [
+   1125,
+   406,
+   1192,
+   483
+  ],
+  "px": 2723,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   1153,
+   949,
+   1225,
+   984
+  ],
+  "px": 983,
+  "vis": 1.0
+ },
+ {
+  "id": 3,
+  "name": "gear",
+  "label": "Brass gear",
+  "box": [
+   860,
+   569,
+   944,
+   641
+  ],
+  "px": 3150,
+  "vis": 0.8
+ },
+ {
+  "id": 4,
+  "name": "screwdriver",
+  "label": "Screwdriver",
+  "box": [
+   1061,
+   600,
+   1090,
+   675
+  ],
+  "px": 1079,
+  "vis": 0.8
+ },
+ {
+  "id": 5,
+  "name": "pliers",
+  "label": "Pliers",
+  "box": [
+   1001,
+   938,
+   1053,
+   990
+  ],
+  "px": 1289,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "hammer",
+  "label": "Claw hammer",
+  "box": [
+   1319,
+   122,
+   1393,
+   275
+  ],
+  "px": 2350,
+  "vis": 0.84
+ },
+ {
+  "id": 7,
+  "name": "padlock",
+  "label": "Padlock",
+  "box": [
+   1298,
+   900,
+   1352,
+   934
+  ],
+  "px": 1379,
+  "vis": 1.0
+ },
+ {
+  "id": 8,
+  "name": "wrench",
+  "label": "Wrench",
+  "box": [
+   1385,
+   529,
+   1418,
+   647
+  ],
+  "px": 2072,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "oil_can",
+  "label": "Oil can",
+  "box": [
+   1862,
+   776,
+   1970,
+   926
+  ],
+  "px": 6769,
+  "vis": 0.99
+ },
+ {
+  "id": 10,
+  "name": "hourglass",
+  "label": "Hourglass",
+  "box": [
+   1021,
+   1144,
+   1079,
+   1263
+  ],
+  "px": 4844,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "magnifier",
+  "label": "Magnifying glass",
+  "box": [
+   2316,
+   811,
+   2371,
+   928
+  ],
+  "px": 3267,
+  "vis": 1.0
+ },
+ {
+  "id": 12,
+  "name": "thimble",
+  "label": "Silver thimble",
+  "box": [
+   2248,
+   829,
+   2296,
+   881
+  ],
+  "px": 1630,
+  "vis": 0.82
+ },
+ {
+  "id": 13,
+  "name": "tuning_fork",
+  "label": "Tuning fork",
+  "box": [
+   458,
+   843,
+   478,
+   958
+  ],
+  "px": 1073,
+  "vis": 1.0
+ },
+ {
+  "id": 14,
+  "name": "corkscrew",
+  "label": "Corkscrew",
+  "box": [
+   1577,
+   903,
+   1633,
+   953
+  ],
+  "px": 1149,
+  "vis": 0.8
+ },
+ {
+  "id": 15,
+  "name": "coin",
+  "label": "Silver dollar",
+  "box": [
+   1048,
+   468,
+   1104,
+   524
+  ],
+  "px": 2487,
+  "vis": 1.0
+ },
+ {
+  "id": 16,
+  "name": "compass",
+  "label": "Compass",
+  "box": [
+   1494,
+   389,
+   1565,
+   475
+  ],
+  "px": 4065,
+  "vis": 0.99
+ },
+ {
+  "id": 17,
+  "name": "light_bulb",
+  "label": "Light bulb",
+  "box": [
+   2077,
+   865,
+   2130,
+   951
+  ],
+  "px": 2999,
+  "vis": 0.98
+ },
+ {
+  "id": 18,
+  "name": "pocketknife",
+  "label": "Pocketknife",
+  "box": [
+   1314,
+   666,
+   1400,
+   711
+  ],
+  "px": 1314,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "cardinal",
+  "label": "Cardinal figurine",
+  "box": [
+   934,
+   847,
+   1012,
+   933
+  ],
+  "px": 2701,
+  "vis": 0.96
+ },
+ {
+  "id": 20,
+  "name": "spinning_top",
+  "label": "Spinning top",
+  "box": [
+   877,
+   1184,
+   923,
+   1247
+  ],
+  "px": 1274,
+  "vis": 1.0
+ },
+ {
+  "id": 21,
+  "name": "die",
+  "label": "Ivory die",
+  "box": [
+   1349,
+   901,
+   1396,
+   952
+  ],
+  "px": 2227,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "thread",
+  "label": "Spool of thread",
+  "box": [
+   1082,
+   1180,
+   1164,
+   1246
+  ],
+  "px": 3484,
+  "vis": 1.0
+ },
+ {
+  "id": 23,
+  "name": "metronome",
+  "label": "Metronome",
+  "box": [
+   1170,
+   1088,
+   1265,
+   1235
+  ],
+  "px": 8955,
+  "vis": 0.93
+ },
+ {
+  "id": 24,
+  "name": "harmonica",
+  "label": "Harmonica",
+  "box": [
+   2111,
+   907,
+   2191,
+   931
+  ],
+  "px": 1597,
+  "vis": 1.0
+ },
+ {
+  "id": 25,
+  "name": "paintbrush",
+  "label": "Paintbrush",
+  "box": [
+   1850,
+   817,
+   1865,
+   965
+  ],
+  "px": 1284,
+  "vis": 1.0
+ },
+ {
+  "id": 26,
+  "name": "toy_train",
+  "label": "Toy locomotive",
+  "box": [
+   1141,
+   1104,
+   1206,
+   1187
+  ],
+  "px": 3234,
+  "vis": 0.95
+ },
+ {
+  "id": 27,
+  "name": "spoon",
+  "label": "Silver spoon",
+  "box": [
+   2138,
+   763,
+   2161,
+   863
+  ],
+  "px": 839,
+  "vis": 0.84
+ },
+ {
+  "id": 28,
+  "name": "chess_rook",
+  "label": "Chess rook",
+  "box": [
+   2137,
+   229,
+   2210,
+   275
+  ],
+  "px": 2307,
+  "vis": 0.87
+ }
+]
