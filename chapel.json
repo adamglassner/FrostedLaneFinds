@@ -1,0 +1,353 @@
+[
+ {
+  "id": 1,
+  "name": "handbell",
+  "label": "Brass handbell",
+  "box": [
+   909,
+   777,
+   994,
+   830
+  ],
+  "px": 1743,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   1288,
+   632,
+   1332,
+   720
+  ],
+  "px": 919,
+  "vis": 0.84
+ },
+ {
+  "id": 3,
+  "name": "locket",
+  "label": "Gold locket",
+  "box": [
+   1640,
+   120,
+   1677,
+   188
+  ],
+  "px": 814,
+  "vis": 0.85
+ },
+ {
+  "id": 4,
+  "name": "coin",
+  "label": "Silver dollar",
+  "box": [
+   2259,
+   408,
+   2306,
+   456
+  ],
+  "px": 1742,
+  "vis": 1.0
+ },
+ {
+  "id": 5,
+  "name": "letter",
+  "label": "Sealed letter",
+  "box": [
+   2248,
+   1254,
+   2344,
+   1349
+  ],
+  "px": 6636,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "horseshoe",
+  "label": "Horseshoe",
+  "box": [
+   1036,
+   630,
+   1116,
+   727
+  ],
+  "px": 3048,
+  "vis": 1.0
+ },
+ {
+  "id": 7,
+  "name": "gear",
+  "label": "Brass gear",
+  "box": [
+   330,
+   807,
+   403,
+   829
+  ],
+  "px": 1212,
+  "vis": 1.0
+ },
+ {
+  "id": 8,
+  "name": "feather",
+  "label": "White feather",
+  "box": [
+   1879,
+   1245,
+   1911,
+   1385
+  ],
+  "px": 2081,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "star_ornament",
+  "label": "Tin star",
+  "box": [
+   1406,
+   762,
+   1486,
+   844
+  ],
+  "px": 2111,
+  "vis": 1.0
+ },
+ {
+  "id": 10,
+  "name": "ring",
+  "label": "Sapphire ring",
+  "box": [
+   877,
+   48,
+   920,
+   100
+  ],
+  "px": 707,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "tuning_fork",
+  "label": "Tuning fork",
+  "box": [
+   2076,
+   1266,
+   2102,
+   1390
+  ],
+  "px": 1302,
+  "vis": 1.0
+ },
+ {
+  "id": 12,
+  "name": "watch",
+  "label": "Pocket watch",
+  "box": [
+   1932,
+   750,
+   1987,
+   819
+  ],
+  "px": 2183,
+  "vis": 1.0
+ },
+ {
+  "id": 13,
+  "name": "violin",
+  "label": "Violin",
+  "box": [
+   1663,
+   325,
+   1759,
+   540
+  ],
+  "px": 10686,
+  "vis": 1.0
+ },
+ {
+  "id": 14,
+  "name": "holly",
+  "label": "Holly sprig",
+  "box": [
+   846,
+   344,
+   918,
+   397
+  ],
+  "px": 1079,
+  "vis": 1.0
+ },
+ {
+  "id": 15,
+  "name": "cardinal",
+  "label": "Cardinal figurine",
+  "box": [
+   803,
+   767,
+   848,
+   838
+  ],
+  "px": 1071,
+  "vis": 0.56
+ },
+ {
+  "id": 16,
+  "name": "ribbon_spool",
+  "label": "Wax seal stamp",
+  "box": [
+   346,
+   429,
+   426,
+   456
+  ],
+  "px": 1265,
+  "vis": 1.0
+ },
+ {
+  "id": 17,
+  "name": "photograph",
+  "label": "Loose photograph",
+  "box": [
+   1571,
+   777,
+   1653,
+   846
+  ],
+  "px": 5346,
+  "vis": 1.0
+ },
+ {
+  "id": 18,
+  "name": "spectacles",
+  "label": "Reading glasses",
+  "box": [
+   1406,
+   794,
+   1519,
+   840
+  ],
+  "px": 1109,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "pinecone",
+  "label": "Pinecone",
+  "box": [
+   2055,
+   768,
+   2122,
+   822
+  ],
+  "px": 2587,
+  "vis": 1.0
+ },
+ {
+  "id": 20,
+  "name": "trumpet",
+  "label": "Bugle",
+  "box": [
+   1434,
+   805,
+   1569,
+   862
+  ],
+  "px": 2774,
+  "vis": 1.0
+ },
+ {
+  "id": 21,
+  "name": "lantern",
+  "label": "Storm lantern",
+  "box": [
+   1978,
+   689,
+   2051,
+   828
+  ],
+  "px": 5087,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "jingle_bell",
+  "label": "Sleigh bells",
+  "box": [
+   1028,
+   840,
+   1126,
+   869
+  ],
+  "px": 1810,
+  "vis": 1.0
+ },
+ {
+  "id": 23,
+  "name": "matchbox",
+  "label": "Matchbox",
+  "box": [
+   1143,
+   839,
+   1221,
+   869
+  ],
+  "px": 1868,
+  "vis": 1.0
+ },
+ {
+  "id": 24,
+  "name": "hourglass",
+  "label": "Hourglass",
+  "box": [
+   810,
+   728,
+   859,
+   827
+  ],
+  "px": 3053,
+  "vis": 0.98
+ },
+ {
+  "id": 25,
+  "name": "nutcracker",
+  "label": "Nutcracker",
+  "box": [
+   1340,
+   686,
+   1396,
+   829
+  ],
+  "px": 5350,
+  "vis": 1.0
+ },
+ {
+  "id": 26,
+  "name": "stamp",
+  "label": "Postage stamp",
+  "box": [
+   2053,
+   107,
+   2090,
+   150
+  ],
+  "px": 1382,
+  "vis": 1.0
+ },
+ {
+  "id": 27,
+  "name": "thimble",
+  "label": "Silver thimble",
+  "box": [
+   1315,
+   825,
+   1365,
+   864
+  ],
+  "px": 1482,
+  "vis": 1.0
+ }
+]
