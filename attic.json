@@ -1,0 +1,353 @@
+[
+ {
+  "id": 1,
+  "name": "violin",
+  "label": "Violin",
+  "box": [
+   669,
+   175,
+   760,
+   364
+  ],
+  "px": 8390,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "photograph",
+  "label": "Loose photograph",
+  "box": [
+   1104,
+   521,
+   1191,
+   592
+  ],
+  "px": 5619,
+  "vis": 1.0
+ },
+ {
+  "id": 3,
+  "name": "music_box",
+  "label": "Music box",
+  "box": [
+   1103,
+   1017,
+   1199,
+   1113
+  ],
+  "px": 6972,
+  "vis": 0.99
+ },
+ {
+  "id": 4,
+  "name": "chess_knight",
+  "label": "Chess knight",
+  "box": [
+   670,
+   1318,
+   759,
+   1380
+  ],
+  "px": 3083,
+  "vis": 1.0
+ },
+ {
+  "id": 5,
+  "name": "locket",
+  "label": "Gold locket",
+  "box": [
+   1419,
+   540,
+   1461,
+   602
+  ],
+  "px": 856,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "thimble",
+  "label": "Silver thimble",
+  "box": [
+   1373,
+   713,
+   1411,
+   758
+  ],
+  "px": 1305,
+  "vis": 1.0
+ },
+ {
+  "id": 7,
+  "name": "bottle_ship",
+  "label": "Ship in a bottle",
+  "box": [
+   371,
+   1300,
+   540,
+   1382
+  ],
+  "px": 4589,
+  "vis": 0.51
+ },
+ {
+  "id": 8,
+  "name": "camera",
+  "label": "Folding camera",
+  "box": [
+   1880,
+   1264,
+   2017,
+   1386
+  ],
+  "px": 12828,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "hourglass",
+  "label": "Hourglass",
+  "box": [
+   482,
+   911,
+   584,
+   965
+  ],
+  "px": 3317,
+  "vis": 0.85
+ },
+ {
+  "id": 10,
+  "name": "ring",
+  "label": "Sapphire ring",
+  "box": [
+   1168,
+   1059,
+   1213,
+   1118
+  ],
+  "px": 917,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "perfume",
+  "label": "Perfume bottle",
+  "box": [
+   568,
+   457,
+   611,
+   540
+  ],
+  "px": 2305,
+  "vis": 1.0
+ },
+ {
+  "id": 12,
+  "name": "feather",
+  "label": "White feather",
+  "box": [
+   457,
+   605,
+   485,
+   708
+  ],
+  "px": 1437,
+  "vis": 1.0
+ },
+ {
+  "id": 13,
+  "name": "snowshoe",
+  "label": "Snowshoe",
+  "box": [
+   961,
+   1217,
+   1025,
+   1404
+  ],
+  "px": 4925,
+  "vis": 0.8
+ },
+ {
+  "id": 14,
+  "name": "ice_skate",
+  "label": "Ice skate",
+  "box": [
+   848,
+   1273,
+   990,
+   1406
+  ],
+  "px": 7682,
+  "vis": 0.91
+ },
+ {
+  "id": 15,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   1824,
+   239,
+   1855,
+   326
+  ],
+  "px": 872,
+  "vis": 0.86
+ },
+ {
+  "id": 16,
+  "name": "spectacles",
+  "label": "Reading glasses",
+  "box": [
+   2064,
+   1340,
+   2189,
+   1395
+  ],
+  "px": 2766,
+  "vis": 1.0
+ },
+ {
+  "id": 17,
+  "name": "domino",
+  "label": "Domino",
+  "box": [
+   967,
+   1056,
+   997,
+   1122
+  ],
+  "px": 1269,
+  "vis": 1.0
+ },
+ {
+  "id": 18,
+  "name": "spinning_top",
+  "label": "Spinning top",
+  "box": [
+   585,
+   1301,
+   635,
+   1365
+  ],
+  "px": 1502,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "trumpet",
+  "label": "Bugle",
+  "box": [
+   664,
+   388,
+   818,
+   458
+  ],
+  "px": 2300,
+  "vis": 0.81
+ },
+ {
+  "id": 20,
+  "name": "metronome",
+  "label": "Metronome",
+  "box": [
+   1071,
+   1256,
+   1153,
+   1399
+  ],
+  "px": 4778,
+  "vis": 0.52
+ },
+ {
+  "id": 21,
+  "name": "toy_train",
+  "label": "Toy locomotive",
+  "box": [
+   961,
+   1051,
+   1100,
+   1152
+  ],
+  "px": 9272,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "button",
+  "label": "Coat button",
+  "box": [
+   1463,
+   718,
+   1503,
+   758
+  ],
+  "px": 1289,
+  "vis": 1.0
+ },
+ {
+  "id": 23,
+  "name": "fountain_pen",
+  "label": "Fountain pen",
+  "box": [
+   986,
+   846,
+   999,
+   937
+  ],
+  "px": 824,
+  "vis": 0.95
+ },
+ {
+  "id": 24,
+  "name": "binoculars",
+  "label": "Binoculars",
+  "box": [
+   597,
+   857,
+   709,
+   968
+  ],
+  "px": 9498,
+  "vis": 1.0
+ },
+ {
+  "id": 25,
+  "name": "playing_card",
+  "label": "Queen of Hearts",
+  "box": [
+   2005,
+   1276,
+   2053,
+   1368
+  ],
+  "px": 3177,
+  "vis": 1.0
+ },
+ {
+  "id": 26,
+  "name": "compass",
+  "label": "Compass",
+  "box": [
+   751,
+   658,
+   804,
+   720
+  ],
+  "px": 2220,
+  "vis": 1.0
+ },
+ {
+  "id": 27,
+  "name": "shoehorn",
+  "label": "Tin whistle",
+  "box": [
+   2044,
+   1261,
+   2063,
+   1387
+  ],
+  "px": 1084,
+  "vis": 1.0
+ }
+]
