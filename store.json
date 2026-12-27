@@ -1,0 +1,366 @@
+[
+ {
+  "id": 1,
+  "name": "teapot",
+  "label": "Teapot",
+  "box": [
+   802,
+   891,
+   939,
+   980
+  ],
+  "px": 6479,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "salt_shaker",
+  "label": "Salt shaker",
+  "box": [
+   301,
+   960,
+   366,
+   1002
+  ],
+  "px": 1827,
+  "vis": 1.0
+ },
+ {
+  "id": 3,
+  "name": "spoon",
+  "label": "Silver spoon",
+  "box": [
+   1109,
+   843,
+   1128,
+   953
+  ],
+  "px": 850,
+  "vis": 1.0
+ },
+ {
+  "id": 4,
+  "name": "corkscrew",
+  "label": "Corkscrew",
+  "box": [
+   2223,
+   410,
+   2284,
+   507
+  ],
+  "px": 1233,
+  "vis": 1.0
+ },
+ {
+  "id": 5,
+  "name": "thread",
+  "label": "Spool of thread",
+  "box": [
+   966,
+   885,
+   1029,
+   930
+  ],
+  "px": 2054,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "button",
+  "label": "Coat button",
+  "box": [
+   1704,
+   794,
+   1743,
+   832
+  ],
+  "px": 1173,
+  "vis": 1.0
+ },
+ {
+  "id": 7,
+  "name": "scissors",
+  "label": "Scissors",
+  "box": [
+   1751,
+   867,
+   1798,
+   984
+  ],
+  "px": 1401,
+  "vis": 0.97
+ },
+ {
+  "id": 8,
+  "name": "matchbox",
+  "label": "Matchbox",
+  "box": [
+   1321,
+   1150,
+   1402,
+   1209
+  ],
+  "px": 3427,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "candy_cane",
+  "label": "Candy cane",
+  "box": [
+   754,
+   867,
+   805,
+   960
+  ],
+  "px": 1516,
+  "vis": 1.0
+ },
+ {
+  "id": 10,
+  "name": "perfume",
+  "label": "Perfume bottle",
+  "box": [
+   1193,
+   257,
+   1237,
+   344
+  ],
+  "px": 2435,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "milk_bottle",
+  "label": "Milk bottle",
+  "box": [
+   645,
+   847,
+   710,
+   1007
+  ],
+  "px": 7948,
+  "vis": 1.0
+ },
+ {
+  "id": 12,
+  "name": "stamp",
+  "label": "Postage stamp",
+  "box": [
+   1319,
+   927,
+   1363,
+   984
+  ],
+  "px": 2302,
+  "vis": 1.0
+ },
+ {
+  "id": 13,
+  "name": "coin",
+  "label": "Silver dollar",
+  "box": [
+   1073,
+   1286,
+   1132,
+   1343
+  ],
+  "px": 2650,
+  "vis": 1.0
+ },
+ {
+  "id": 14,
+  "name": "light_bulb",
+  "label": "Light bulb",
+  "box": [
+   1728,
+   883,
+   1780,
+   967
+  ],
+  "px": 2544,
+  "vis": 1.0
+ },
+ {
+  "id": 15,
+  "name": "jingle_bell",
+  "label": "Sleigh bells",
+  "box": [
+   787,
+   1313,
+   911,
+   1341
+  ],
+  "px": 2940,
+  "vis": 1.0
+ },
+ {
+  "id": 16,
+  "name": "kettle",
+  "label": "Copper kettle",
+  "box": [
+   1161,
+   839,
+   1331,
+   1009
+  ],
+  "px": 14968,
+  "vis": 1.0
+ },
+ {
+  "id": 17,
+  "name": "fountain_pen",
+  "label": "Fountain pen",
+  "box": [
+   998,
+   736,
+   1011,
+   832
+  ],
+  "px": 936,
+  "vis": 1.0
+ },
+ {
+  "id": 18,
+  "name": "spinning_top",
+  "label": "Spinning top",
+  "box": [
+   906,
+   892,
+   973,
+   949
+  ],
+  "px": 1538,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "domino",
+  "label": "Domino",
+  "box": [
+   1445,
+   277,
+   1478,
+   344
+  ],
+  "px": 2166,
+  "vis": 1.0
+ },
+ {
+  "id": 20,
+  "name": "ribbon_spool",
+  "label": "Wax seal stamp",
+  "box": [
+   894,
+   483,
+   967,
+   509
+  ],
+  "px": 1128,
+  "vis": 1.0
+ },
+ {
+  "id": 21,
+  "name": "ornament",
+  "label": "Red glass bauble",
+  "box": [
+   1163,
+   442,
+   1215,
+   508
+  ],
+  "px": 2236,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "playing_card",
+  "label": "Queen of Hearts",
+  "box": [
+   1788,
+   1134,
+   1855,
+   1222
+  ],
+  "px": 5291,
+  "vis": 1.0
+ },
+ {
+  "id": 23,
+  "name": "walnut",
+  "label": "Walnut",
+  "box": [
+   847,
+   803,
+   886,
+   832
+  ],
+  "px": 822,
+  "vis": 1.0
+ },
+ {
+  "id": 24,
+  "name": "thimble",
+  "label": "Silver thimble",
+  "box": [
+   1585,
+   131,
+   1625,
+   174
+  ],
+  "px": 1332,
+  "vis": 1.0
+ },
+ {
+  "id": 25,
+  "name": "mitten",
+  "label": "Red mitten",
+  "box": [
+   1243,
+   830,
+   1293,
+   935
+  ],
+  "px": 2553,
+  "vis": 0.99
+ },
+ {
+  "id": 26,
+  "name": "padlock",
+  "label": "Padlock",
+  "box": [
+   567,
+   956,
+   637,
+   996
+  ],
+  "px": 2254,
+  "vis": 1.0
+ },
+ {
+  "id": 27,
+  "name": "teacup",
+  "label": "Teacup",
+  "box": [
+   172,
+   939,
+   272,
+   1002
+  ],
+  "px": 4312,
+  "vis": 1.0
+ },
+ {
+  "id": 28,
+  "name": "snow_globe",
+  "label": "Snow globe",
+  "box": [
+   1928,
+   879,
+   2028,
+   1002
+  ],
+  "px": 9670,
+  "vis": 1.0
+ }
+]
