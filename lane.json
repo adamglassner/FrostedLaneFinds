@@ -1,0 +1,327 @@
+[
+ {
+  "id": 1,
+  "name": "ice_skate",
+  "label": "Ice skate",
+  "box": [
+   1825,
+   1226,
+   1936,
+   1290
+  ],
+  "px": 3292,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "mitten",
+  "label": "Red mitten",
+  "box": [
+   286,
+   510,
+   337,
+   592
+  ],
+  "px": 2834,
+  "vis": 1.0
+ },
+ {
+  "id": 3,
+  "name": "horseshoe",
+  "label": "Horseshoe",
+  "box": [
+   1089,
+   1176,
+   1185,
+   1229
+  ],
+  "px": 2417,
+  "vis": 1.0
+ },
+ {
+  "id": 4,
+  "name": "jingle_bell",
+  "label": "Sleigh bells",
+  "box": [
+   1886,
+   923,
+   1971,
+   944
+  ],
+  "px": 1257,
+  "vis": 1.0
+ },
+ {
+  "id": 5,
+  "name": "pinecone",
+  "label": "Pinecone",
+  "box": [
+   833,
+   1131,
+   913,
+   1198
+  ],
+  "px": 2908,
+  "vis": 0.71
+ },
+ {
+  "id": 6,
+  "name": "snowshoe",
+  "label": "Snowshoe",
+  "box": [
+   267,
+   129,
+   338,
+   319
+  ],
+  "px": 3943,
+  "vis": 0.68
+ },
+ {
+  "id": 7,
+  "name": "binoculars",
+  "label": "Binoculars",
+  "box": [
+   2028,
+   1161,
+   2123,
+   1272
+  ],
+  "px": 7948,
+  "vis": 1.0
+ },
+ {
+  "id": 8,
+  "name": "holly",
+  "label": "Holly sprig",
+  "box": [
+   201,
+   371,
+   290,
+   430
+  ],
+  "px": 1572,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "star_ornament",
+  "label": "Tin star",
+  "box": [
+   1279,
+   862,
+   1309,
+   934
+  ],
+  "px": 814,
+  "vis": 0.66
+ },
+ {
+  "id": 10,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   908,
+   868,
+   943,
+   949
+  ],
+  "px": 904,
+  "vis": 1.0
+ },
+ {
+  "id": 11,
+  "name": "milk_bottle",
+  "label": "Milk bottle",
+  "box": [
+   692,
+   1065,
+   757,
+   1210
+  ],
+  "px": 6753,
+  "vis": 0.8
+ },
+ {
+  "id": 12,
+  "name": "whistle",
+  "label": "Conductor's whistle",
+  "box": [
+   303,
+   459,
+   363,
+   487
+  ],
+  "px": 939,
+  "vis": 1.0
+ },
+ {
+  "id": 13,
+  "name": "trumpet",
+  "label": "Bugle",
+  "box": [
+   675,
+   1112,
+   859,
+   1158
+  ],
+  "px": 1343,
+  "vis": 0.6
+ },
+ {
+  "id": 14,
+  "name": "spectacles",
+  "label": "Reading glasses",
+  "box": [
+   820,
+   913,
+   924,
+   955
+  ],
+  "px": 2532,
+  "vis": 1.0
+ },
+ {
+  "id": 15,
+  "name": "candy_cane",
+  "label": "Candy cane",
+  "box": [
+   1389,
+   832,
+   1429,
+   913
+  ],
+  "px": 864,
+  "vis": 0.76
+ },
+ {
+  "id": 16,
+  "name": "cardinal",
+  "label": "Cardinal figurine",
+  "box": [
+   1954,
+   1189,
+   2027,
+   1262
+  ],
+  "px": 2108,
+  "vis": 1.0
+ },
+ {
+  "id": 17,
+  "name": "coin",
+  "label": "Silver dollar",
+  "box": [
+   1250,
+   911,
+   1295,
+   956
+  ],
+  "px": 1566,
+  "vis": 1.0
+ },
+ {
+  "id": 18,
+  "name": "camera",
+  "label": "Folding camera",
+  "box": [
+   956,
+   845,
+   1065,
+   933
+  ],
+  "px": 5899,
+  "vis": 0.63
+ },
+ {
+  "id": 19,
+  "name": "feather",
+  "label": "White feather",
+  "box": [
+   2255,
+   535,
+   2292,
+   650
+  ],
+  "px": 1414,
+  "vis": 1.0
+ },
+ {
+  "id": 20,
+  "name": "button",
+  "label": "Coat button",
+  "box": [
+   897,
+   607,
+   927,
+   643
+  ],
+  "px": 930,
+  "vis": 0.88
+ },
+ {
+  "id": 21,
+  "name": "letter",
+  "label": "Sealed letter",
+  "box": [
+   2269,
+   362,
+   2380,
+   447
+  ],
+  "px": 7419,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "watch",
+  "label": "Pocket watch",
+  "box": [
+   2224,
+   221,
+   2291,
+   299
+  ],
+  "px": 2835,
+  "vis": 1.0
+ },
+ {
+  "id": 23,
+  "name": "toy_train",
+  "label": "Toy locomotive",
+  "box": [
+   724,
+   570,
+   803,
+   644
+  ],
+  "px": 4442,
+  "vis": 0.86
+ },
+ {
+  "id": 24,
+  "name": "kettle",
+  "label": "Copper kettle",
+  "box": [
+   835,
+   823,
+   914,
+   934
+  ],
+  "px": 4074,
+  "vis": 0.78
+ },
+ {
+  "id": 25,
+  "name": "padlock",
+  "label": "Padlock",
+  "box": [
+   1753,
+   951,
+   1808,
+   1027
+  ],
+  "px": 2863,
+  "vis": 1.0
+ }
+]
