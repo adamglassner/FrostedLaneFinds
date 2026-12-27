@@ -1,0 +1,340 @@
+[
+ {
+  "id": 1,
+  "name": "whistle",
+  "label": "Conductor's whistle",
+  "box": [
+   1751,
+   1151,
+   1810,
+   1173
+  ],
+  "px": 853,
+  "vis": 1.0
+ },
+ {
+  "id": 2,
+  "name": "ticket",
+  "label": "Train ticket",
+  "box": [
+   1074,
+   828,
+   1159,
+   839
+  ],
+  "px": 751,
+  "vis": 1.0
+ },
+ {
+  "id": 3,
+  "name": "watch",
+  "label": "Pocket watch",
+  "box": [
+   439,
+   195,
+   497,
+   253
+  ],
+  "px": 1956,
+  "vis": 0.73
+ },
+ {
+  "id": 4,
+  "name": "binoculars",
+  "label": "Binoculars",
+  "box": [
+   1802,
+   1035,
+   1858,
+   1130
+  ],
+  "px": 3716,
+  "vis": 0.56
+ },
+ {
+  "id": 5,
+  "name": "camera",
+  "label": "Folding camera",
+  "box": [
+   976,
+   760,
+   1075,
+   840
+  ],
+  "px": 6781,
+  "vis": 1.0
+ },
+ {
+  "id": 6,
+  "name": "fountain_pen",
+  "label": "Fountain pen",
+  "box": [
+   952,
+   746,
+   965,
+   843
+  ],
+  "px": 902,
+  "vis": 1.0
+ },
+ {
+  "id": 7,
+  "name": "compass",
+  "label": "Compass",
+  "box": [
+   410,
+   72,
+   472,
+   145
+  ],
+  "px": 3027,
+  "vis": 1.0
+ },
+ {
+  "id": 8,
+  "name": "spectacles",
+  "label": "Reading glasses",
+  "box": [
+   770,
+   804,
+   871,
+   842
+  ],
+  "px": 2382,
+  "vis": 1.0
+ },
+ {
+  "id": 9,
+  "name": "harmonica",
+  "label": "Harmonica",
+  "box": [
+   1799,
+   1127,
+   1891,
+   1166
+  ],
+  "px": 2016,
+  "vis": 0.94
+ },
+ {
+  "id": 10,
+  "name": "pocketknife",
+  "label": "Pocketknife",
+  "box": [
+   308,
+   267,
+   392,
+   294
+  ],
+  "px": 908,
+  "vis": 0.72
+ },
+ {
+  "id": 11,
+  "name": "coin",
+  "label": "Silver dollar",
+  "box": [
+   1880,
+   558,
+   1906,
+   600
+  ],
+  "px": 852,
+  "vis": 0.59
+ },
+ {
+  "id": 12,
+  "name": "letter",
+  "label": "Sealed letter",
+  "box": [
+   1849,
+   615,
+   1954,
+   698
+  ],
+  "px": 5795,
+  "vis": 0.9
+ },
+ {
+  "id": 13,
+  "name": "domino",
+  "label": "Domino",
+  "box": [
+   1889,
+   1151,
+   1937,
+   1182
+  ],
+  "px": 1101,
+  "vis": 1.0
+ },
+ {
+  "id": 14,
+  "name": "violin",
+  "label": "Violin",
+  "box": [
+   518,
+   379,
+   607,
+   574
+  ],
+  "px": 9085,
+  "vis": 0.99
+ },
+ {
+  "id": 15,
+  "name": "trumpet",
+  "label": "Bugle",
+  "box": [
+   1819,
+   370,
+   1972,
+   435
+  ],
+  "px": 2689,
+  "vis": 1.0
+ },
+ {
+  "id": 16,
+  "name": "corkscrew",
+  "label": "Corkscrew",
+  "box": [
+   1776,
+   544,
+   1832,
+   634
+  ],
+  "px": 965,
+  "vis": 0.91
+ },
+ {
+  "id": 17,
+  "name": "skeleton_key",
+  "label": "Skeleton key",
+  "box": [
+   915,
+   745,
+   957,
+   845
+  ],
+  "px": 1364,
+  "vis": 1.0
+ },
+ {
+  "id": 18,
+  "name": "playing_card",
+  "label": "Queen of Hearts",
+  "box": [
+   529,
+   132,
+   600,
+   222
+  ],
+  "px": 4968,
+  "vis": 1.0
+ },
+ {
+  "id": 19,
+  "name": "matchbox",
+  "label": "Matchbox",
+  "box": [
+   652,
+   817,
+   712,
+   840
+  ],
+  "px": 1127,
+  "vis": 1.0
+ },
+ {
+  "id": 20,
+  "name": "stamp",
+  "label": "Postage stamp",
+  "box": [
+   2037,
+   226,
+   2080,
+   276
+  ],
+  "px": 1802,
+  "vis": 0.97
+ },
+ {
+  "id": 21,
+  "name": "pipe",
+  "label": "Briar pipe",
+  "box": [
+   1189,
+   803,
+   1295,
+   842
+  ],
+  "px": 1520,
+  "vis": 1.0
+ },
+ {
+  "id": 22,
+  "name": "toy_train",
+  "label": "Toy locomotive",
+  "box": [
+   1415,
+   749,
+   1499,
+   823
+  ],
+  "px": 2560,
+  "vis": 1.0
+ },
+ {
+  "id": 24,
+  "name": "mitten",
+  "label": "Red mitten",
+  "box": [
+   344,
+   530,
+   405,
+   625
+  ],
+  "px": 3843,
+  "vis": 1.0
+ },
+ {
+  "id": 25,
+  "name": "feather",
+  "label": "White feather",
+  "box": [
+   1163,
+   724,
+   1191,
+   836
+  ],
+  "px": 1506,
+  "vis": 1.0
+ },
+ {
+  "id": 26,
+  "name": "photograph",
+  "label": "Loose photograph",
+  "box": [
+   1366,
+   766,
+   1457,
+   844
+  ],
+  "px": 6723,
+  "vis": 1.0
+ },
+ {
+  "id": 27,
+  "name": "handbell",
+  "label": "Brass handbell",
+  "box": [
+   1073,
+   735,
+   1119,
+   827
+  ],
+  "px": 2074,
+  "vis": 1.0
+ }
+]
